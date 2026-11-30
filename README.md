@@ -35,7 +35,7 @@
 ## 安装
 
 ```bash
-git clone https://github.com/<你的用户名>/737-fim-search.git
+git clone https://github.com/mabingbing2023/737-fim-search.git
 cd 737-fim-search/app
 
 # 1. 安装依赖（uv 自动创建虚拟环境）
