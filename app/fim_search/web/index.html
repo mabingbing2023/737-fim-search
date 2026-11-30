@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>737 FIM 排故程序检索</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">737 FIM 排故检索</div>
+  <button id="manual-btn" type="button" title="手册版本管理">手册</button>
+  <button id="stats-btn" type="button" title="正确答案积累与命中率统计">统计</button>
+  <form id="search-form" autocomplete="off">
+    <input id="q" type="search" placeholder="输入故障代码、维护信息、任务号、跳开关号，或中文/英文故障描述，例如：左再循环风扇不转、212 090 00" autofocus>
+    <select id="aircraft" title="按机号过滤有效性"><option value="">全部机号</option></select>
+    <button type="submit">搜索</button>
+  </form>
+</header>
+<section id="understanding" hidden></section>
+<main>
+  <section id="results">
+    <div class="placeholder">
+      <p>支持的输入：</p>
+      <ul>
+        <li>故障代码 <code>212 090 00</code>，客舱故障代码 <code>D24 29</code></li>
+        <li>维护信息号 <code>21-51018</code>，或信息原文 <code>PFTC CNTRL INOP</code></li>
+        <li>FIM 任务号 <code>21-27 TASK 806</code>，AMM 任务号 <code>21-25-02-000-801</code>，跳开关号 <code>C01433</code></li>
+        <li>中文或英文故障描述：<code>APU启动不了</code>、<code>STAB OUT OF TRIM light</code></li>
+      </ul>
+      <p class="note">检索结果仅用于定位手册程序，请以手册原文为准。</p>
+    </div>
+  </section>
+  <section id="detail" hidden></section>
+</main>
+<dialog id="term-dialog">
+  <form method="dialog" id="term-form">
+    <h3>补充词典</h3>
+    <label>中文（同义词用 | 分隔）<input name="zh" required></label>
+    <label>英文（手册原文写法，多种写法用 | 分隔）<input name="en" required placeholder="例如 recirculation fan"></label>
+    <div id="term-suggestions" class="suggestions" hidden></div>
+    <label>类别
+      <select name="category">
+        <option value="component">部件 component（必选词）</option>
+        <option value="system">系统 system（必选词）</option>
+        <option value="indication">指示/灯光 indication（必选词）</option>
+        <option value="state">现象/状态 state（必选词）</option>
+        <option value="location">位置 location（可选词）</option>
+        <option value="phase">飞行阶段 phase（可选词）</option>
+        <option value="generic">通用词 generic（可选词）</option>
+        <option value="ignore">忽略词 ignore</option>
+      </select>
+    </label>
+    <p class="hint">英文请先在 PDF 里确认手册的实际写法，否则检索不到。</p>
+    <div class="actions"><button value="cancel" formnovalidate>取消</button><button value="ok" class="primary">保存</button></div>
+  </form>
+</dialog>
+<dialog id="manual-dialog">
+  <h3>手册版本管理</h3>
+  <div id="edition-list" class="editions"><div class="loading">加载中……</div></div>
+  <h4>导入新手册</h4>
+  <p class="hint" style="color:var(--muted)">把波音下发的手册包（解压后的文件夹，内含 index.html 和 PDF 文件）路径粘贴到下面，支持 FIM、AMM（程序分册）、SSM、WDM、FRM。手册会被复制到应用目录，原件可以删除或移动。</p>
+  <div id="import-candidates"></div>
+  <div class="import-row">
+    <input id="import-path" placeholder="例如 /Users/xxx/Downloads/JOY_FIM__D633A103-JOY__PDF_20260215T080000Z">
+    <button id="inspect-btn" type="button">检查</button>
+  </div>
+  <div id="inspect-result" hidden></div>
+  <div class="actions"><button id="manual-close" value="cancel" formnovalidate form="none" type="button">关闭</button></div>
+</dialog>
+<dialog id="stats-dialog">
+  <h3>正确答案积累</h3>
+  <div id="stats-body"><div class="loading">统计中……</div></div>
+  <div class="actions"><button id="stats-close" type="button">关闭</button></div>
+</dialog>
+<div id="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

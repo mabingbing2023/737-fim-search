@@ -1,0 +1,530 @@
+﻿zh,en,category
+空调|空调系统,air conditioning,system
+组件|空调组件|空调包|PACK,pack|assembly,component
+左组件,l pack|left pack,component
+右组件,r pack|right pack,component
+组件活门|流量控制活门|组件流量控制活门,flow control valve|pack valve|flow control and shutoff valve,component
+温度控制活门,temperature control valve|tcv,component
+配平空气|配平空气活门,trim air|trim air valve|zone trim valve,component
+区域温度|区域温度控制,zone temperature,system
+温度控制器|组件区域温度控制器,pack/zone temperature controller|temperature controller|pack/zn con,component
+冲压空气|冲压门|冲压空气门,ram air|ram door|ram air door,component
+混合总管,mix manifold,component
+空气循环机|ACM,air cycle machine,component
+再循环风扇|循环风扇,recirculation fan,component
+再循环滤|再循环过滤器,recirculation filter|recirculation air filter,component
+设备冷却|电子设备冷却,equipment cooling|equip cooling,system
+排气风扇|设备冷却排气风扇,exhaust fan,component
+供气风扇|设备冷却供气风扇,supply fan,component
+低流量探测器|低流量传感器,low flow detector,component
+增压|座舱增压|客舱增压,pressurization|cabin pressure,system
+座舱高度|客舱高度,cabin altitude|cabin alt,indication
+座舱高度警告|客舱高度警告|座舱高度警告喇叭,cabin altitude warning|cabin altitude warning horn,indication
+压差|座舱压差,differential pressure|diff press|pressure differential,indication
+升降率|座舱升降率|座舱爬升率,cabin rate|cabin climb|rate of change,indication
+外流活门|排气活门,outflow valve|ofv,component
+增压控制器|座舱压力控制器|DCPC,cabin pressure controller|digital cabin pressure controller|dcpc|cab press con,component
+增压控制面板|座舱压力控制面板,cabin pressure control module|cabin pressure selector panel|pressurization panel,component
+自动失效|自动失效灯,auto fail|auto fail light,indication
+备用灯|ALTN灯,altn light,indication
+人工方式|人工模式,manual mode|manual,state
+起雾|雾气,fog,state
+湿度大,high humidity,state
+自动驾驶|AP|自驾,autopilot|a/p|digital flight control system|dfcs,system
+飞行控制计算机|FCC,flight control computer|fcc,component
+方式控制面板|MCP,mode control panel|mcp,component
+飞行指引|飞行指引仪|FD,flight director|f/d,system
+自动油门|自动推力|AT,autothrottle|a/t,system
+自动油门电门|AT电门,autothrottle switch|a/t switch,component
+自动油门作动器|自动油门伺服马达,autothrottle servo motor|autothrottle brake assembly,component
+偏航阻尼|偏航阻尼器|YD,yaw damper,system
+失速管理偏航阻尼计算机|SMYD,stall management yaw damper|smyd,component
+马赫配平,mach trim,system
+速度配平,speed trim,system
+速度配平失效,speed trim fail,indication
+安定面配平|水平安定面配平|安定面,stabilizer trim|stab trim|horizontal stabilizer,system
+安定面配平马达|配平马达,stabilizer trim motor|stab trim motor,component
+安定面失配平|安定面不在配平位|配平不对,stab out of trim,indication
+安定面配平切断电门,stab trim cutout|stabilizer trim cutout,component
+安定面配平失控|配平失控,stabilizer runaway|stab trim runaway|runaway,state
+高频|高频通讯|HF,hf|high frequency,system
+甚高频|甚高频通讯|VHF,vhf|very high frequency,system
+卫星通讯|SATCOM,satcom|satellite communication,system
+应急定位发射机|ELT,elt|emergency locator transmitter,component
+ACARS|数据链,acars,system
+选择呼叫|SELCAL,selcal,system
+旅客广播|客舱广播|广播|PA,passenger address|pa,system
+内话|服务内话,interphone|service interphone,system
+客舱内话,cabin interphone,system
+飞行内话,flight interphone,system
+地面呼叫|地勤呼叫,ground crew call|ground call,system
+音频控制面板|ACP,audio control panel,component
+乘务员控制面板|乘务员面板,attendant control panel|acp,component
+耳机,headset,component
+话筒|麦克风,microphone|mic,component
+手持话筒|话机,handset,component
+驾驶舱话音记录器|话音记录器|CVR,voice recorder|cockpit voice recorder|cvr,component
+钟声|谐音|铃声,chime,indication
+视频监控,video surveillance,system
+电源|电源系统,electrical power|power,system
+发电机,generator|gen,component
+整体驱动发电机|IDG|恒装,idg|integrated drive generator,component
+发电机控制组件|GCU,generator control unit|gcu,component
+APU发电机,apu generator,component
+汇流条|汇流排,bus,component
+转换汇流条,transfer bus,component
+转换汇流条断电,transfer bus off,indication
+汇流条控制组件|BPCU,bus power control unit|bpcu,component
+地面电源|外电源,ground power|external power,system
+备用电源,standby power,system
+电瓶|蓄电池,battery,component
+电瓶充电器|充电器,battery charger,component
+变压整流器|TRU|TR,transformer rectifier unit|tru,component
+静变流机,static inverter|inverter,component
+交流电,ac,generic
+直流电,dc,generic
+断路器|跳开关|跳开关跳出,circuit breaker,component
+继电器,relay,component
+电门|开关,switch,component
+线路|导线|线束,wiring|wire harness,component
+插头|接头,connector,component
+跳开|脱扣,trip|trip off,state
+IDG脱开|恒装脱开,drive disconnect|idg disconnect,state
+客舱|旅客舱,passenger cabin|passenger compartment|cabin,location
+座椅|旅客座椅,passenger seat|seat,component
+厨房,galley,component
+厕所|卫生间|洗手间,lavatory|lav,component
+货舱,cargo compartment|cargo,location
+货舱门,cargo door,component
+乘客服务组件|PSU,passenger service unit|psu|service unit,component
+行李架,stowage bin|overhead bin,component
+遮光板|窗帘,window shade|shade,component
+火警,fire|fire warning,indication
+火警探测|火警探测系统,fire detection,system
+过热,overheat|ovht,state
+过热探测,overheat detection,system
+发动机火警,engine fire,indication
+APU火警,apu fire,indication
+火警探测控制组件,fire detection control module|eng/apu fire,component
+灭火瓶|灭火器,fire extinguisher|extinguisher bottle|bottle,component
+爆炸帽,squib,component
+烟雾探测器|烟雾探测,smoke detector|smoke detection,component
+货舱烟雾|货舱火警,cargo smoke|cargo fire|cargo compartment smoke,indication
+厕所烟雾,lavatory smoke,indication
+轮舱火警|轮舱过热,wheel well fire|wheel well overheat,indication
+翼身过热|机翼过热,wing-body overheat|wing body overheat|wing overheat,indication
+飞控|飞行操纵,flight control|flt control,system
+副翼,aileron,component
+副翼配平,aileron trim,component
+方向舵,rudder,component
+方向舵配平,rudder trim,component
+升降舵,elevator,component
+感觉定中组件|升降舵感觉,feel and centering unit|elevator feel,component
+失速警告|抖杆,stall warning|stick shaker,indication
+襟翼|后缘襟翼,trailing edge flap|flap,component
+前缘襟翼,leading edge flap|le flap,component
+缝翼|前缘缝翼,slat|leading edge slat,component
+前缘装置,leading edge device|le device|le flap/slat,component
+襟翼不对称|襟翼歪斜|襟翼倾斜,flap asymmetry|flap skew|skew,state
+襟翼位置指示|襟翼指示,flap position indicator|flap position,indication
+襟缝翼电子组件|FSEU,flap/slat electronics unit|fseu,component
+襟翼电动马达|备用襟翼马达,flap electric motor|alternate flap,component
+襟翼载荷限制,flap load relief|flap load limiter,system
+自动缝翼,autoslat,system
+扰流板|飞行扰流板,spoiler|flight spoiler,component
+地面扰流板,ground spoiler,component
+减速板|速度刹车,speedbrake|speed brake,component
+减速板警告|减速板预位,speedbrake armed|speed brake do not arm|speedbrake do not arm,indication
+燃油|燃油系统,fuel,system
+加油|压力加油,refuel|fueling|pressure fueling,system
+加油面板,fueling panel|refuel panel,component
+加油活门,refuel valve|fueling shutoff valve,component
+燃油泵|增压泵|油泵,fuel pump|boost pump,component
+交输|交输活门,crossfeed|crossfeed valve,component
+燃油关断活门|翼梁活门,spar valve|fuel shutoff valve,component
+发动机燃油活门,engine valve|eng valve,component
+油量|燃油量|油量指示,fuel quantity|fuel quantity indicating|fqis,indication
+油量处理组件|FQPU,fuel quantity processor unit|fqpu,component
+油温|燃油温度,fuel temperature,indication
+燃油滤|燃油滤旁通,fuel filter|filter bypass|fuel filter bypass,component
+低压力,low pressure,indication
+中央油箱,center tank,location
+主油箱|机翼油箱,main tank|wing tank,location
+液压|液压系统,hydraulic|hydraulics,system
+A系统,system a,location
+B系统,system b,location
+备用液压|备用系统,standby hydraulic|standby system,system
+发动机驱动泵|EDP,engine driven pump|edp,component
+电动马达驱动泵|电动泵|EMDP,electric motor driven pump|emdp|elec,component
+液压油量|液压油,hydraulic quantity|hydraulic fluid|hydraulic oil quantity,indication
+液压油箱,hydraulic reservoir|reservoir,component
+液压压力,hydraulic pressure,indication
+PTU|动力转换组件,power transfer unit|ptu,component
+防冰|除冰,anti-ice|anti-icing,system
+机翼防冰|大翼防冰,wing anti-ice|wing thermal anti-icing,system
+发动机防冰|整流罩防冰|进气道防冰,engine anti-ice|cowl anti-ice|inlet cowl anti-icing,system
+空速管|皮托管,pitot|pitot probe|pitot tube,component
+探头加温|空速管加温,probe heat|pitot heat|window and pitot heat,system
+总温探头|TAT,total air temperature|tat probe,component
+迎角传感器|攻角传感器|AOA,angle of attack|aoa sensor|alpha vane,component
+风挡加温|窗加温|风挡加热,window heat|windshield heat,system
+风挡,windshield|window,component
+风挡加温控制组件|WHCU,window heat control unit|whcu,component
+雨刷|风挡雨刷,windshield wiper|wiper,component
+排水管加温|排水加温,drain mast|drain heat,component
+钟|时钟,clock,component
+飞行数据记录器|黑匣子|FDR,flight data recorder|fdr,component
+飞行数据采集组件|FDAU,flight data acquisition unit|fdau,component
+打印机,printer,component
+警告|音响警告,aural warning|warning,indication
+主警告|主警戒|MASTER CAUTION,master caution,indication
+警告喇叭|喇叭,horn,indication
+显示|显示系统|通用显示系统|CDS,common display system|cds|display,system
+显示组件|显示器|DU,display unit|du,component
+显示电子组件|DEU,display electronic unit|display electronics unit|deu,component
+空白|黑屏|无显示|不显示,blank|no display|indication blank,state
+EICAS|发动机显示,engine display,indication
+地空|空地|空地系统,air/ground|air ground system,system
+空地继电器,air/ground relay,component
+接近电门|接近传感器,proximity switch|proximity sensor,component
+接近电门电子组件|PSEU,proximity switch electronics unit|pseu,component
+起落架,landing gear|gear,component
+主起落架|主起,main landing gear|main gear,component
+前起落架|前起,nose landing gear|nose gear,component
+收起落架|收轮|收上,retract|retraction,state
+放起落架|放轮|放下,extend|extension,state
+收不上|收不起来,does not retract,state
+放不下|放不下来,does not extend,state
+起落架手柄,landing gear lever|gear lever,component
+起落架位置指示|起落架指示,landing gear position indicating|gear position,indication
+绿灯,green light,indication
+红灯,red light,indication
+起落架警告|起落架喇叭,landing gear warning|gear warning horn,indication
+下位锁,down lock|downlock|dn lkd,component
+上位锁,up lock|uplock|up lkd,component
+刹车,brake,component
+防滞|防滞刹车,antiskid,system
+自动刹车,autobrake,system
+防滞自动刹车控制组件,antiskid/autobrake control unit|aacu,component
+停留刹车|停机刹车,parking brake,component
+前轮转弯|转弯,nose wheel steering|steering,system
+机轮|轮子,wheel,component
+轮胎,tire,component
+抖动|摆振,shimmy|vibrates,state
+灯|灯光,light,component
+驾驶舱灯光|驾驶舱照明,flight compartment light|flight deck light,component
+客舱灯光|客舱照明,passenger compartment light|cabin light,component
+阅读灯,reading light,component
+外部灯光|外部照明,exterior light,component
+着陆灯,landing light,component
+滑行灯,taxi light,component
+航行灯,navigation light|position light,component
+防撞灯|信标灯,anti-collision light|beacon light,component
+频闪灯,strobe light,component
+应急灯|应急照明,emergency light|emergency lighting,component
+出口指示灯|出口标志,exit sign|emergency exit sign,component
+货舱灯,cargo compartment light,component
+手电筒,flashlight,component
+惯导|大气数据惯性基准|ADIRS|IRS,adirs|irs|air data inertial reference,system
+大气数据惯性基准组件|ADIRU,air data inertial reference unit|adiru,component
+惯导方式选择面板|IRS方式选择,irs mode select unit|msu,component
+对准|惯导对准,align|alignment,state
+备用仪表|综合备用仪表|ISFD,integrated standby flight display|isfd|standby,component
+备用罗盘|磁罗盘,standby magnetic compass|magnetic compass,component
+无线电磁指示器|RMI,radio magnetic indicator|rmi,component
+仪表着陆|盲降|ILS,ils|instrument landing system|localizer|glideslope,system
+多模式接收机|MMR,multi-mode receiver|mmr,component
+指点信标,marker beacon,system
+无线电高度表|无线电高度|RA,radio altimeter|radio alt,system
+平视显示|平显|HUD,head-up display|hud,system
+气象雷达|雷达,weather radar|wxr,system
+TCAS|防撞系统,tcas|traffic alert and collision avoidance,system
+近地警告|EGPWS|GPWS,ground proximity warning|gpws|egpws|ground prox,system
+甚高频全向信标|VOR,vor,system
+应答机|ATC应答机,atc transponder|transponder|atc,system
+测距机|DME,dme|distance measuring equipment,system
+自动定向机|ADF,adf|automatic direction finder,system
+GPS|卫星定位,gps|global positioning,system
+飞行管理计算机|FMC|FMS,flight management computer|fmc|fmcs,component
+控制显示组件|CDU,control display unit|cdu,component
+导航数据库|数据库,navigation database|database,generic
+EFIS控制面板,efis control panel,component
+马赫空速警告|超速警告,mach airspeed warning|overspeed,indication
+氧气|氧气系统,oxygen,system
+机组氧气,crew oxygen|flight crew oxygen,system
+旅客氧气|氧气面罩|面罩,passenger oxygen|oxygen mask|pass oxy,system
+氧气瓶,oxygen cylinder|oxygen bottle,component
+引气|引气系统,bleed|bleed air|pneumatic,system
+引气跳开|引气断开,bleed trip off,indication
+引气活门,bleed valve|bleed air valve|prsov,component
+隔离活门,isolation valve,component
+管道压力|引气压力,duct pressure,indication
+双引气,dual bleed,indication
+管道渗漏|引气渗漏|管道泄漏,duct leak|duct leakage,state
+预冷器,precooler,component
+饮用水|水系统,potable water|water,system
+水量指示,water quantity,indication
+污水|废水|污水系统,waste|waste water|waste disposal,system
+马桶|真空马桶,toilet|vacuum toilet,component
+污水箱,waste tank,component
+机载网络|网络服务器,onboard network|network file server|nfs,system
+惰化|氮气发生|制氮|NGS,nitrogen generation|ngs,system
+APU|辅助动力装置,apu|auxiliary power unit,system
+启动不了|起动不了|不能启动|无法启动|启动不起来|起不来|启动失败|起动失败,does not start|start fail|no start,state
+APU进气门,apu air inlet|inlet door,component
+APU电子控制组件|ECU,electronic control unit|ecu,component
+APU引气,apu bleed,system
+APU滑油,apu oil,system
+APU燃油,apu fuel,system
+APU失效|APU故障,apu fault|apu fail,indication
+APU超速,apu overspeed,indication
+起动转换组件|SCU,start converter unit|scu,component
+起动发电机,starter-generator|starter generator,component
+发动机,engine|eng,system
+1号发|1发|左发|1号发动机,engine 1|no. 1 engine|left engine|eng 1,component
+2号发|2发|右发|2号发动机,engine 2|no. 2 engine|right engine|eng 2,component
+发动机电子控制器|EEC|FADEC,eec|electronic engine control|electronic engine controller,component
+液压机械组件|HMU,hydromechanical unit|hmu,component
+起动|发动机起动,engine start|start,state
+起动机,starter,component
+起动活门,start valve|start vlv,component
+点火|点火系统,ignition,system
+点火器|电嘴,igniter,component
+发动机附件组件|EAU,engine accessory unit|eau,component
+反推|反推装置,thrust reverser|reverser|t/r,system
+反推手柄,reverse thrust lever|t/r lever,component
+反推不能收回|反推收不回|反推收不上,thrust reverser stow|t/r stow|stow,state
+油门|推力手柄,thrust lever,component
+起动手柄,start lever,component
+滑油,oil,system
+滑油压力,oil pressure,indication
+滑油温度,oil temperature|oil temp,indication
+滑油量|滑油量指示,oil quantity,indication
+滑油滤|滑油滤旁通,oil filter|oil filter bypass,component
+排气温度|EGT,exhaust gas temperature|egt,indication
+N1|风扇转速,n1,indication
+N2|核心机转速,n2,indication
+转速|转速指示,tachometer|speed sensor|rpm,indication
+振动|发动机振动,vibration|airborne vibration,state
+振动监控|AVM,airborne vibration monitor|avm,system
+燃油流量|燃油流量指示,fuel flow,indication
+可调静子叶片|VSV,variable stator vane|vsv,component
+可调放气活门|VBV,variable bleed valve|vbv,component
+瞬态放气活门|TBV,transient bleed valve|tbv,component
+门|舱门,door,component
+登机门|前登机门|旅客门,entry door|passenger door|forward entry door,component
+服务门,service door|galley door,component
+应急出口|翼上出口,emergency exit|overwing exit,component
+驾驶舱门,flight deck door|flight compartment door,component
+门警告|门指示,door warning|door indication,indication
+滑梯|应急滑梯,escape slide|slide,component
+驾驶舱窗|驾驶舱风挡,flight compartment window|flight deck window,component
+客舱窗,cabin window|passenger cabin window,component
+雷击|雷电,lightning strike|lightning,state
+鸟击|冰雹,bird strike|hail strike|bird/hail strike,state
+重着陆,hard landing,state
+超重着陆,overweight landing,state
+颠簸|严重颠簸|紊流,turbulence|severe turbulence,state
+火山灰,volcanic ash,state
+擦尾|擦机尾,tail strike|tail dragged,state
+不工作|坏了|不起作用|没反应|不动作,does not operate|inoperative|inop|fail|failure,state
+故障|有问题,fault|fail|failure|problem,generic
+灯亮|亮灯|亮了|点亮|灯燃亮,light on|light is on|light comes on|illuminated,state
+不亮|不亮灯|灯不亮,does not come on|light is off|not on,state
+常亮|一直亮|不灭|不熄灭|灭不了|一直在亮,stays on|is always on|does not go off,state
+灭不掉|不熄,does not go off|stays on,state
+闪烁|闪亮|闪,flash|flashes|flicker,state
+间歇|时有时无|偶发,intermittent|intermittently,state
+跳动|波动|摆动|不稳定|指示跳,fluctuate|fluctuates|unstable|erratic,state
+指示不准|指示错误|指示异常|指示不正确,incorrect indication|indication problem|erroneous|inaccurate,state
+无指示|没有指示|指示消失,no indication|indication blank|does not show,state
+不一致|不同|偏差大|分裂,disagree|does not agree|split|not the same|divergent,state
+超限|超出范围,out of range|exceed|exceedance,state
+打不开|不能打开|开不了,does not open,state
+关不上|不能关闭|关不了,does not close,state
+卡住|卡阻|卡滞,stuck|jammed|jam,state
+很慢|慢|速度慢,slow,state
+异响|噪音|噪声|响声,noise|noisy|pounding,state
+漏|渗漏|泄漏|漏油|漏水|漏气,leak|leakage|leaking,state
+冒烟|烟雾|有烟,smoke,state
+异味|气味|味道|有味道|有异味,odor|fumes|smell,state
+烧焦味|焦糊味,burning odor|electrical burning,state
+温度高|温度过高,high temperature|overheat|too hot,state
+温度低|温度过低,low temperature|too cold,state
+太热|座舱热|客舱太热,too hot|hot,state
+太冷|座舱冷|客舱太冷,too cold|cold,state
+压力高,high pressure,state
+压力低|低压,low pressure,state
+不能保持|保持不住|维持不住,cannot maintain|cannot keep,state
+不能接通|接不通|接通不了,does not engage,state
+自动断开|断开|脱开|脱离,disengage|disconnect,state
+不能转换,does not transfer,state
+自检|BITE|测试,bite|test,generic
+自检不通过|测试失败,bite fail|test fail,state
+维护信息|维护信息号,maintenance message,generic
+左|左侧|左边,left|l,location
+右|右侧|右边,right|r,location
+机长|左座|机长侧,captain|capt,location
+副驾驶|右座|副驾驶侧,first officer|f/o,location
+驾驶舱,flight compartment|flight deck|cockpit,location
+电子舱|EE舱|设备舱,electronic equipment compartment|ee compartment|equipment bay,location
+机翼|大翼,wing,location
+机身,fuselage|body,location
+发动机舱,nacelle,location
+轮舱,wheel well,location
+空中|飞行中|在空中,in flight|in the air|during flight,phase
+地面|在地面,on the ground|ground,phase
+起飞,takeoff,phase
+着陆|落地,landing,phase
+巡航,cruise,phase
+滑行,taxi,phase
+前部|前侧|前面,forward|fwd,location
+后部|后侧|后面,aft,location
+前货舱,forward cargo|fwd cargo,location
+后货舱,aft cargo,location
+活门|阀门|阀,valve,component
+泵,pump,component
+传感器|感应器,sensor,component
+马达|电机|电动机,motor,component
+作动筒|作动器,actuator,component
+控制面板|面板,panel|control panel,component
+计算机|电脑,computer,component
+控制器|控制组件,controller|control unit,component
+指示器|表,indicator,component
+指示,indication,indication
+警告灯,warning light,indication
+信息,message,indication
+风扇,fan,component
+加热器|加温器,heater,component
+探测器,detector,component
+滤|过滤器|滤网,filter,component
+管道,duct,component
+软件,software,component
+烟味|有烟味|烟雾味,smoke|fumes|odor,state
+亮|亮起|点亮了,light on|light is on|illuminated|comes on,state
+灭|熄灭|灭了,off|goes off|light off,state
+不转|不运转|转不起来,does not operate|does not turn|does not rotate,state
+接不上|挂不上|衔接不上,does not engage,state
+不停|停不下来|停不了|不停止|不能停止,does not stop|does not go off|does not shut off,state
+消耗大|消耗高|消耗快|耗量大,consumption is high|high consumption|consumption,state
+无效|失效信息,invalid,state
+压力,pressure,indication
+前轮,nose wheel,component
+主轮,main wheel,component
+发射|在发射|一直发射,transmit|transmission|on|activated,state
+备用位|ALTN位|备用档,altn|alternate,state
+正常位|NORM位|正常档,norm|normal,state
+关断位|OFF位,off,state
+1号发电机|1发发电机|左发电机,gen 1|generator 1|no. 1 generator,component
+2号发电机|2发发电机|右发电机,gen 2|generator 2|no. 2 generator,component
+飞控A|A飞控,flt control a|flight control a,component
+飞控B|B飞控,flt control b|flight control b,component
+减震支柱|减震柱|减震器,shock strut,component
+很大|很|里|一直在|一直|有点|特别|非常,_ignore_,ignore
+油箱,tank,location
+1号油箱|左油箱|1号主油箱,tank 1,component
+2号油箱|右油箱|2号主油箱,tank 2,component
+前泵,fwd pump|forward pump,component
+后泵,aft pump,component
+左泵,left pump|left fuel pump|l pump,component
+右泵,right pump|right fuel pump|r pump,component
+失效,fail|failure|inoperative|does not operate,state
+温度,temperature|temp,indication
+温度传感器,temperature sensor|temp sensor,component
+压力传感器,pressure sensor,component
+压力电门,pressure switch,component
+温度电门,temperature switch,component
+通讯|通信|联络,communication|comm,generic
+通讯中断|通信中断|联系不上|失去通讯|通讯丢失,communication lost|lost|loss of communication,state
+中断|丢失|丢了,lost|loss,state
+座舱,cabin|flight compartment,location
+不够|不足|偏低,low|insufficient,state
+短路,short|short circuit,state
+断路|开路,open circuit|open,state
+内部|内部故障,internal|internal fault,state
+收起|收回,retract|stow,state
+放出|展开|打开反推,extend|deploy,state
+运转|运行|工作时|运转时,operation|operating|operates,state
+加温|加热,heat|heating,state
+不加温|不加热|不热|不发热,does not heat,state
+排水管|排放管|排水杆,drain mast|drain,component
+设置|设定|设好,set,state
+进气|进口,inlet|intake,location
+进气温度,inlet temperature,indication
+过热探测器|过热传感器,overheat detector,component
+电压,voltage,indication
+电流,current,indication
+频率,frequency,indication
+信号,signal,generic
+数据,data,generic
+总线|数据总线,bus|data bus,component
+位置,position,indication
+指示灯,light|indicator light,component
+警戒,caution,indication
+速度,speed,indication
+高度,altitude,indication
+空速,airspeed,indication
+航向,heading,indication
+姿态,attitude,indication
+手柄,lever|handle,component
+按钮,button|switch,component
+旋钮|选择器,selector|knob,component
+保险|保险丝,fuse,component
+灯泡,lamp|bulb,component
+扬声器|喇叭响,speaker,component
+天线,antenna,component
+收发机,transceiver|xcvr,component
+接收机,receiver,component
+发射机,transmitter,component
+磨损,worn|wear,state
+破损|损坏|坏损,damaged|damage,state
+裂纹|裂了|开裂,crack|cracked,state
+腐蚀,corrosion,state
+松动|松了,loose,state
+脱落|掉了|缺失,missing|came off,state
+结冰|冰,ice|icing,state
+水,water,generic
+供气,supply|air supply,generic
+排气,exhaust,generic
+冷却,cooling,generic
+自动,auto|automatic,generic
+人工|手动,manual,generic
+备用,standby|alternate|altn,generic
+主,main|primary,generic
+应急,emergency,generic
+正常,normal,generic
+接通,engage|on,state
+打开,open,state
+关闭|关上,close|closed,state
+关断,shutoff|shut off,state
+指令|指令位,command|commanded,generic
+高,high,state
+低,low,state
+无,no,state
+超温,overtemperature|overtemp|overheat,state
+喘振,surge|stall,state
+熄火,flameout,state
+停车|关车|自动停车,shutdown|auto shutdown,state
+起动悬挂|悬挂起动,hung start,state
+热起动,hot start,state
+推力,thrust,indication
+推力不对称,thrust asymmetry|asymmetric thrust,state
+计算机内部故障,computer internal fault|internal fault,state
+安装,installation,generic
+拆除|拆卸,removal,generic
+拆装,removal/installation,generic
+更换,replacement,generic
+检查,inspection|check,generic
+操作测试,operational test,generic
+启用,activation,generic
+停用,deactivation,generic
+清洁|清洗,cleaning,generic
+修理,repair,generic
+勤务,servicing,generic
+外部,external,location
+详细,detailed,generic
+目视,visual,generic
+系统,system,generic
+调节|调整,adjustment,generic
+再循环,recirculation,component
+附件装置,accessory unit,component

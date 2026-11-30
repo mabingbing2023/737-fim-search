@@ -1,0 +1,24 @@
+[project]
+name = "fim-search"
+version = "0.1.0"
+description = "737 FIM fault isolation procedure search"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165.0",
+    "huggingface-hub>=2.4.0",
+    "numpy>=2.5.5",
+    "onnxruntime>=1.32.0",
+    "pymupdf>=2.1",
+    "tokenizers>=0.23.3",
+    "uvicorn>=0.54.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.1",
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
